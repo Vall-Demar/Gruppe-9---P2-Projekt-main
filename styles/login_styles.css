@@ -1,0 +1,48 @@
+body{
+    background-image: linear-gradient(rgb(9,0,69),rgb(9,0,69), #66618C, white);
+    height: 100vh;
+    color: white;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+hr{
+    height: 2px;
+    background-color: rgb(33, 26, 81);
+    border: none;
+}
+
+br{
+    line-height: 15px;
+}
+
+div{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    max-height: fit-content;
+    max-width: fit-content;
+    transform: translate(-50%, -50%);
+    text-align: left;
+    line-height: 30px;
+}
+
+input{
+    font-size: 120%;
+}
+
+.loginButton{ /*Kan ikke få knappen centreret*/
+    border: none;
+    border-radius: 10px;
+    padding-left: 15%;
+    padding-right: 15%;
+    padding-top: 5%;
+    padding-bottom: 5%;
+    color: white;
+    font-size: 20px;
+    background-color: rgb(0, 45, 179);
+    text-decoration: none;
+}   .loginButton:hover{
+    background-color: rgba(230, 234, 247);
+    color: rgb(0, 45, 179);
+}

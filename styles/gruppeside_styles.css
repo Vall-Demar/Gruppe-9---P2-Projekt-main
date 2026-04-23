@@ -1,0 +1,326 @@
+header {
+    display: flex;
+    justify-content: space-between; /* pushes left and right apart */
+    align-items: center; /* vertically centers items */
+
+    padding: 5px 20px;
+    border-bottom: 2px solid grey;
+}
+
+.left, .right {
+    display: flex;
+    align-items: center;
+}
+
+.main-color {
+    color: #211A52;
+}
+
+.menu-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+}
+/* menu button spans for the lines */
+.menu-button span {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background: #211A52;
+  margin: 5px 0;
+  position: relative;
+}
+
+.uk-flag {
+    padding-right: 30px;
+}
+
+.hus {
+    padding-right: 30px;
+    padding-bottom: 1px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+a:visited {
+    color: inherit;
+}
+
+a img {
+    border: none;
+}
+
+.box {
+    height: 510px;
+    width: 450px;
+    border-radius: 10px;
+    background-color: #F2F2F2;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    /*box-shadow: 2px 2px 4px 4px lightgrey;*/
+    padding: 0px 0px 0px 0px;
+    
+
+    margin-left: 50px; /*hvor meget plads der er til venstre*/
+    margin-top: 40px; /*hvor meget plads der er til header*/
+
+   display: flex;
+   flex-direction: column;
+   overflow: hidden;
+}
+
+.box-header {
+    background-color: #211A52;
+    padding: 15px 0px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.ydre-box {
+    height: 420px;
+    max-width: 450px;
+    width: 100%;
+    background-color: #211A52;
+    border-radius: 0px 0px 10px 10px;
+    padding: 0px 30px 30px 30px;
+    margin-top: 0px;
+    margin-right: 50px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.members-list {
+    flex: 1;
+    overflow-y: auto;
+    padding: 14px 20px 20px 20px;
+    background-color: #F2F2F2;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.members-list::-webkit-scrollbar {
+    display: none;
+}
+
+.medlem-box {
+    height: 70px;
+    width: 100%;
+    background-color: white;
+    padding: 0 10px;
+    border-radius: 75px;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    margin-bottom: 14px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.profile {
+    text-align: center;
+    color: white;
+    font-size: 22px;
+}
+
+h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    text-transform: none;
+    letter-spacing: 0.5px;
+}
+
+.profile-info img {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    object-fit: cover; /*sørger for at profibilledet ikke bliver distorted lige meget hvilket format det er i*/
+    border: 2px solid white;
+    margin: 0;
+}
+
+.profile-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #211A52;
+    font-size: 16px;
+
+}
+
+h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    line-height: 1.4;
+
+}
+
+.profile-traits-bars {
+    margin-top: 20px;
+}
+
+.trait {
+    margin-bottom: 15px;
+    font-size: 14px;
+    color: white;
+}
+
+.bar {
+    width: 100%;
+    height: 10px;
+    background-color: rgba(255,255,255,0.3);
+    border-radius: 10px;
+    margin: 5px 0;
+}
+
+.fill {
+    height: 100%;
+    background-color: white;
+    border-radius: 10px;
+    width: 0;
+    animation: loadbar 1.5s forwards;
+}
+
+@keyframes loadbar{
+    from {width:0;}
+}
+
+.percent {
+    font-size: 12px;
+}
+
+.main-layout {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    align-items: flex-start;
+    margin-top: 28px;
+}
+
+.chat-box {
+    height: 510px;
+    max-width: 450px;
+    width: 100%;
+    background-color: #211A52;
+    border-radius: 10px;
+    padding: 0px 30px 30px 30px;
+    margin-top: 40px;
+    margin-right: 50px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.chat-header {
+    background-color: #211A52;
+    padding: 15px 15px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    text-align: center;
+}
+
+.chat-title {
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 0.5;
+    text-align: center;
+    text-transform: none;
+}
+
+.chat-messages {
+    flex: 1;
+    background-color: #F2F2F2;
+    border-radius: 12px;
+    padding: 15px;
+    overflow-y: auto;
+    margin-bottom: 15px;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.message {
+    max-width: 80%;
+    padding: 10px 14px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    line-height: 1.4;
+    font-size: 14px;
+    box-shadow: 2px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.received {
+    background-color: #4A417A;
+    align-self: flex-start;
+    color: white;
+}
+
+.sent {
+    background-color: white;
+    color: #211A52;
+    margin-left: auto;
+}
+
+.chat-input-area {
+    display: flex;
+    gap: 10px;
+    align-items: flex-end;
+}
+
+.chat-input-area textarea {
+    flex: 1;
+    height: 30px;
+    resize: none;
+    border: none;
+    border-radius: 12px;
+    padding: 12px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    outline: none;
+}
+
+.chat-input-area button {
+    height: 54px;
+    padding: 0 20px;
+    border: none;
+    border-radius: 12px;
+    background-color: white;
+    color: #211A52;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.chat-input-area button:hover {
+    opacity: 0.9;
+}
+
+
+
+/*
+--font-primary: "Barlow", sans-serif;
+--font-secondary: "Montserrat", sans-serif;
+--font-tertiary: "Space Mono", monospace;
+
+--main-color: #211A52;
+--link-color: #211A52;
+--text-color: #202020;
+--hover-color: #4306DD;
+--decline-color: #f6f6f6;
+--decline-text: #000;
+--decline-hover: #dddddd;
+--footer-background: #f6f6f6;
+--cookies-list-background: #F4F7F7;
+--cookies-details-divider: #e0e0e0;
+*/

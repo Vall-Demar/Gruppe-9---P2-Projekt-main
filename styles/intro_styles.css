@@ -1,0 +1,389 @@
+personality-test {
+  display: flex;
+  flex-direction: column;
+  height: 585px;
+  align-items: flex-start;
+  padding: -2px 0px 0px;
+  position: relative;
+  background-color: #ffffff;
+}
+
+.personality-test .layout {
+  display: flex;
+  flex-direction: column;
+  height: 585.33px;
+  align-items: flex-start;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  background-color: #f9fafb;
+}
+
+.personality-test .navigation {
+  display: flex;
+  flex-direction: column;
+  height: 82px;
+  align-items: flex-start;
+  padding: 0px 0px 2px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  background-color: #ffffff;
+  border-bottom-width: 2px;
+  border-bottom-style: solid;
+  border-color: #211a52;
+}
+
+.personality-test .container {
+  display: flex;
+  height: 80px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0px 24px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+}
+
+.personality-test .image-aalborg-wrapper {
+  display: flex;
+  width: 152.24px;
+  height: 48px;
+  align-items: center;
+  position: relative;
+}
+
+.personality-test .image-aalborg {
+  position: relative;
+  flex: 1;
+  flex-grow: 1;
+  height: 48px;
+  background-image: url(https://asccent.grad.hr/wp-content/uploads/sites/17/2024/12/aau.svg);
+  background-size: 300px 300px;
+  background-position: 50% 50%;
+}
+
+.personality-test .div {
+  display: flex;
+  width: 170.53px;
+  height: 40px;
+  align-items: center;
+  gap: 16px;
+  position: relative;
+}
+
+.personality-test .container-2 {
+  display: flex;
+  height: 40px;
+  align-items: flex-start;
+  gap: 8px;
+  position: relative;
+  flex: 1;
+  flex-grow: 1;
+}
+
+.personality-test .button {
+  all: unset;
+  box-sizing: border-box;
+  position: relative;
+  flex: 1;
+  flex-grow: 1;
+  height: 40px;
+  background-color: #211a52;
+  border-radius: 10px;
+}
+
+.personality-test .text-wrapper {
+  position: absolute;
+  top: 6px;
+  left: 16px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #ffffff;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+.personality-test .div-wrapper {
+  all: unset;
+  box-sizing: border-box;
+  position: relative;
+  width: 52.56px;
+  height: 40px;
+  border-radius: 10px;
+}
+
+.personality-test .text-wrapper-2 {
+  position: absolute;
+  top: 6px;
+  left: 15px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #4a5565;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+.personality-test .link {
+  display: flex;
+  flex-direction: column;
+  width: 40px;
+  height: 40px;
+  align-items: flex-start;
+  padding: 8px 8px 0px;
+  position: relative;
+  border-radius: 10px;
+}
+
+.personality-test .icon {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 24px;
+}
+
+.personality-test .vector {
+  position: absolute;
+  width: 66.67%;
+  height: 54.17%;
+  top: 45.83%;
+  left: 33.33%;
+}
+
+.personality-test .img {
+  position: absolute;
+  width: 91.67%;
+  height: 95.83%;
+  top: 4.17%;
+  left: 8.33%;
+}
+
+.personality-test .welcome-page {
+  display: flex;
+  height: 503.33px;
+  align-items: center;
+  justify-content: center;
+  padding: 0px 112px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+}
+
+.personality-test .container-3 {
+  display: flex;
+  flex-direction: column;
+  width: 672px;
+  height: 373px;
+  align-items: flex-start;
+  gap: 32px;
+  position: relative;
+}
+
+.personality-test .container-4 {
+  display: flex;
+  flex-direction: column;
+  height: 144px;
+  align-items: flex-start;
+  gap: 16px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+}
+
+.personality-test .heading {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 96px;
+}
+
+.personality-test .text-wrapper-3 {
+  position: absolute;
+  top: -3px;
+  left: 73px;
+  width: 531px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #211a52;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 48px;
+}
+
+.personality-test .paragraph {
+  display: flex;
+  height: 32px;
+  align-items: flex-start;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+}
+
+.personality-test .text-wrapper-4 {
+  position: relative;
+  flex: 1;
+  margin-top: -1.00px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #4a5565;
+  font-size: 24px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 32px;
+}
+
+.personality-test .tag-denne-test-for-wrapper {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 65px;
+}
+
+.personality-test .tag-denne-test-for {
+  position: absolute;
+  top: -2px;
+  left: 58px;
+  width: 556px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #364153;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 32.5px;
+}
+
+.personality-test .container-5 {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 100px;
+}
+
+.personality-test .button-2 {
+  all: unset;
+  box-sizing: border-box;
+  position: absolute;
+  top: 0;
+  left: 246px;
+  width: 180px;
+  height: 60px;
+  display: flex;
+  background-color: #211a52;
+  border-radius: 10px;
+}
+
+.personality-test .text-wrapper-5 {
+  margin-top: 14.7px;
+  width: 95px;
+  height: 28px;
+  margin-left: 43px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #ffffff;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 28px;
+  white-space: nowrap;
+}
+
+.personality-test .paragraph-2 {
+  position: absolute;
+  top: 76px;
+  left: 0;
+  width: 672px;
+  height: 24px;
+  display: flex;
+}
+
+.personality-test .p {
+  margin-top: -1.7px;
+  width: 188px;
+  height: 24px;
+  margin-left: 241.5px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #6a7282;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+/* Customize the label (the container) */
+.boxes {
+  display: block;
+  position: relative;
+  padding-left: 35px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  font-size: 22px;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+/* Hide the browser's default checkbox */
+.boxes input {
+  position: relative;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+}
+
+/* Create a custom checkbox */
+.boxes {
+  position: relative ;
+  top: 0;
+  left: 0;
+  height: 25px;
+  width: 25px;
+  background-color: #eee;
+}
+
+/* On mouse-over, add a grey background color */
+.boxes:hover input ~ .checkmark {
+  background-color: #ccc;
+}
+
+/* When the checkbox is checked, add a blue background */
+.boxes input:checked ~ .checkmark {
+  background-color: #2196F3;
+}
+
+/* Create the checkmark/indicator (hidden when not checked) */
+.boxes:after {
+  content: "";
+  position: relative ;
+  display: none;
+}
+
+/* Show the checkmark when checked */
+.boxes input:checked ~ .checkmark:after {
+  display: block;
+}
+
+/* Style the checkmark/indicator */
+.boxes .checkmark:after {
+  left: 9px;
+  top: 5px;
+  width: 5px;
+  height: 10px;
+  border: solid white;
+  border-width: 0 3px 3px 0;
+  -webkit-transform: rotate(45deg);
+  -ms-transform: rotate(45deg);
+  transform: rotate(45deg);
+}
+

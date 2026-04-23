@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/globals.css">
+  <link rel="stylesheet" href="styles/Questions_styles.css">
+</head>
+<body>
+  <main class="page">
+    <section class="question-wrapper">
+      <div class="progress-area">
+        <div class="progress-text">
+          <span id="question-counter">Spørgsmål 1 af 5</span>
+          <span id="question-percent">20%</span>
+        </div>
+
+        <div class="progress-bar">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </div>
+
+      <div class="question-area">
+        <h1 id="question-title">Hvordan foretrækker du at arbejde i en gruppe?</h1>
+
+        <div class="options" id="options-container">
+          <!-- options inserted by JavaScript -->
+        </div>
+      </div>
+
+      <div class="button-row">
+        <button class="back-btn" id="back-btn" type="button">
+          <span class="arrow">‹</span>
+          <span>Tilbage</span>
+        </button>
+
+        <button class="next-btn" id="next-btn" type="button">
+          <span id="next-btn-text">Næste</span>
+          <span class="arrow">›</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const questions = [
+      {
+        question: "Hvordan foretrækker du at arbejde i en gruppe?",
+        options: [
+          "Jeg tager gerne initiativet og koordinerer opgaverne",
+          "Jeg arbejder bedst når alle bidrager lige meget",
+          "Jeg foretrækker at arbejde selvstændigt og rapportere tilbage",
+          "Jeg tilpasser mig gruppens behov og dynamik"
+        ]
+      },
+      {
+        question: "Hvilken rolle søger du typisk i et projekt?",
+        options: [
+          "Projektleder eller koordinator",
+          "Specialist inden for mit fagområde",
+          "Facilitator der støtter gruppens processer",
+          "Fleksibel støtte der dækker forskellige behov"
+        ]
+      },
+      {
+        question: "Når gruppen står overfor en udfordring, hvad gør du?",
+        options: [
+          "Tager ansvar og finder en løsning hurtigt",
+          "Samler gruppen for at brainstorme løsninger",
+          "Analyserer problemet grundigt før jeg handler",
+          "Foreslår flere alternative tilgange"
+        ]
+      },
+      {
+        question: "Hvordan prioriterer du opgaver i et gruppearbejde?",
+        options: [
+          "Fokuserer på opgaver der får os mod målet hurtigst",
+          "Sikrer at alle opgaver er fair fordelt",
+          "Vælger opgaver jeg kan løse mest effektivt",
+          "Vurderer løbende og omprioriterer efter behov"
+        ]
+      },
+      {
+        question: "Hvad motiverer dig mest i et gruppearbejde?",
+        options: [
+          "At opnå høje resultater og præstere godt",
+          "At udvikle gode relationer med gruppemedlemmer",
+          "At lære nyt og udvikle mine kompetencer",
+          "At bidrage til en positiv og produktiv proces"
+        ]
+      }
+    ];
+
+    let currentQuestion = 0;
+    const answers = new Array(questions.length).fill(null);
+
+    const questionCounter = document.getElementById("question-counter");
+    const questionPercent = document.getElementById("question-percent");
+    const progressFill = document.getElementById("progress-fill");
+    const questionTitle = document.getElementById("question-title");
+    const optionsContainer = document.getElementById("options-container");
+    const backBtn = document.getElementById("back-btn");
+    const nextBtn = document.getElementById("next-btn");
+    const nextBtnText = document.getElementById("next-btn-text");
+
+    function renderQuestion() {
+      const current = questions[currentQuestion];
+      const step = currentQuestion + 1;
+      const percent = Math.round((step / questions.length) * 100);
+
+      questionCounter.textContent = `Spørgsmål ${step} af ${questions.length}`;
+      questionPercent.textContent = `${percent}%`;
+      progressFill.style.width = `${percent}%`;
+      questionTitle.textContent = current.question;
+
+      optionsContainer.innerHTML = "";
+
+      current.options.forEach((option) => {
+  const label = document.createElement("label");
+  label.className = "option-card";
+
+  if (answers[currentQuestion] === option) {
+    label.classList.add("active");
+  }
+
+  const input = document.createElement("input");
+  input.type = "radio";
+  input.name = "question-option";
+  input.value = option;
+  input.checked = answers[currentQuestion] === option;
+
+  input.addEventListener("change", () => {
+    answers[currentQuestion] = option;
+
+    const allCards = optionsContainer.querySelectorAll(".option-card");
+    allCards.forEach(card => card.classList.remove("active"));
+    label.classList.add("active");
+
+    updateButtons();
+  });
+
+  const span = document.createElement("span");
+  span.textContent = option;
+
+  label.appendChild(input);
+  label.appendChild(span);
+  optionsContainer.appendChild(label);
+});
+
+      backBtn.style.visibility = currentQuestion === 0 ? "hidden" : "visible";
+      nextBtnText.textContent = currentQuestion === questions.length - 1 ? "Afslut" : "Næste";
+
+      updateButtons();
+    }
+
+    function updateButtons() {
+      const hasAnswer = answers[currentQuestion] !== null;
+      nextBtn.disabled = !hasAnswer;
+
+      if (nextBtn.disabled) {
+        nextBtn.classList.add("disabled");
+      } else {
+        nextBtn.classList.remove("disabled");
+      }
+    }
+
+    backBtn.addEventListener("click", () => {
+      if (currentQuestion > 0) {
+        currentQuestion--;
+        renderQuestion();
+      }
+    });
+
+    nextBtn.addEventListener("click", () => {
+      if (answers[currentQuestion] === null) return;
+
+      if (currentQuestion < questions.length - 1) {
+        currentQuestion++;
+        renderQuestion();
+      } else {
+        alert("Tak for dine svar!");
+        console.log("Svar:", answers);
+        window.location.href = "loading.html"
+      }
+    });
+
+    renderQuestion();
+  </script>
+</body>
+</html>
